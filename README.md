@@ -167,4 +167,4 @@ Built on the work of
 [derHeinz/divoom-adapter](https://github.com/derHeinz/divoom-adapter) and
 [spezifisch/divo](https://github.com/spezifisch/divo).
 
-Not affiliated with Divoom. Made by Louis Nordbø with Claude. MIT licence.
+Not affiliated with Divoom. Made by Louis Nordbø with Claude. [MIT + NO CLAUDE (MITNC-1.0)](LICENSE).
